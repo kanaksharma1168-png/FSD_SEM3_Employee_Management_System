@@ -1,0 +1,25 @@
+{
+  "name": "employee-management-system",
+  "version": "1.0.0",
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "(index.js)server.js"
+  },
+  "license": "ISC",
+  "author": "kanak",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon.server.js",
+    "start": "node.serve.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
